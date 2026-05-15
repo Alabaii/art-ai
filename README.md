@@ -281,26 +281,6 @@ git commit -m "Initial ART.AI app"
 
 Не используй `git add .`, пока не убедишься, что `node_modules/` и `dist/` действительно игнорируются.
 
-## Подключение GitHub-репозитория
-
-Сначала создай пустой репозиторий на GitHub.
-
-Потом в локальной папке выполни:
-
-```bash
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/art-ai.git
-git push -u origin main
-```
-
-Замени:
-
-```text
-YOUR_USERNAME
-```
-
-на свой GitHub-логин или организацию.
-
 ## Деплой
 
 Проект можно разместить как статический сайт.
